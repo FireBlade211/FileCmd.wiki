@@ -44,6 +44,9 @@ Overwrite the file if it already exists at the destination.
 - `/?` (`/h`, `-h`, `--help`)<br>
 Show help and usage information.
 
+#### Aliases
+`cp`, `cpy`
+
 ## Remarks
 The `COPY` command copies one or more files or directories to a target location.<br><br>
 To copy multiple files or directories, specify the `/M` flag and separate the files or directories with a pipe (`|`) character.

@@ -7,4 +7,5 @@
 - [CLEAR](CLEAR-command)
 - [COPY](COPY-command)
 - [DELETE](DELETE-command)
+- [EXIT](EXIT-command)
 </b>

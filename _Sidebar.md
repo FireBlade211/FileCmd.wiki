@@ -9,4 +9,5 @@
 - [DELETE](DELETE-command)
 - [EXIT](EXIT-command)
 - [LIST](LIST-command)
+- [MAKE](MAKE-command)
 </b>

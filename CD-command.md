@@ -1,4 +1,3 @@
-# `CD` command
 Navigates to a new working directory.<br>
 
 #### Usage

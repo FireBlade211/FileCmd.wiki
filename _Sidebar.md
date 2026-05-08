@@ -8,4 +8,5 @@
 - [COPY](COPY-command)
 - [DELETE](DELETE-command)
 - [EXIT](EXIT-command)
+- [LIST](LIST-command)
 </b>

@@ -6,4 +6,5 @@
 - [CD](CD-command)
 - [CLEAR](CLEAR-command)
 - [COPY](COPY-command)
+- [DELETE](DELETE-command)
 </b>

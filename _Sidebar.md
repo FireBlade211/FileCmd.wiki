@@ -4,4 +4,5 @@
 
 #### Commands
 - [CD](CD-command)
+- [CLEAR](CLEAR-command)
 </b>

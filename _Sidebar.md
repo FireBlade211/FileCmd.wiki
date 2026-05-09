@@ -12,4 +12,5 @@
 - [MAKE](MAKE-command)
 - [MOVE](MOVE-command)
 - [CONNECT](CONNECT-command)
+- [OPEN](OPEN-command)
 </b>

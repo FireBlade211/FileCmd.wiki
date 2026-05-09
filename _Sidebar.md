@@ -13,4 +13,5 @@
 - [MOVE](MOVE-command)
 - [CONNECT](CONNECT-command)
 - [OPEN](OPEN-command)
+- [RECBIN](RECBIN-command)
 </b>

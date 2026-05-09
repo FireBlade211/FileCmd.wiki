@@ -11,4 +11,5 @@
 - [LIST](LIST-command)
 - [MAKE](MAKE-command)
 - [MOVE](MOVE-command)
+- [CONNECT](CONNECT-command)
 </b>

@@ -10,4 +10,5 @@
 - [EXIT](EXIT-command)
 - [LIST](LIST-command)
 - [MAKE](MAKE-command)
+- [MOVE](MOVE-command)
 </b>
